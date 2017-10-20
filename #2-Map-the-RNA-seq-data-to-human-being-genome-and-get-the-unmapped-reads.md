@@ -1,0 +1,1 @@
+The software we use is STAR to map the reads. 
